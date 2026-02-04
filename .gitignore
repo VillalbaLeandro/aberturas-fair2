@@ -1,0 +1,18 @@
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# PHP
+composer.lock
+vendor/
+
+# Environment
+.env
+.env.local
+
+# Project specific
+bk nuestra historia
+stitch_doors_product_catalog/
+stitch_doors_product_catalog (1)/
+stitch_doors_product_catalog (2)/
